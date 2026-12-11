@@ -1,5 +1,9 @@
 # QA Automation Demo — Playwright (Python)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Stars](https://img.shields.io/github/stars/dRaKeN7777/qa-automation-demo?style=social)](https://github.com/dRaKeN7777/qa-automation-demo)
+
 A small, real browser-testing project that demonstrates the core QA loop: write test
 cases, automate the important user journeys, and document everything clearly.
 
